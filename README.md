@@ -26,7 +26,7 @@
 
 ### Windows
 
-1. Download the release archive: [Switch2ProConnect_v1.0_Release.zip](https://github.com/sheeshfr/Switch2ProConnect/releases/download/v1.0/Switch2ProConnect_v1.0_Release.zip).
+1. Download the release archive: [Switch2ProConnect_v1.0_Release.zip](https://github.com/sheeshfr-utilities/Switch2ProConnect/releases/download/v1.0/Switch2ProConnect_v1.0_Release.zip).
 2. Extract the archive and launch `Switch2ProConnect_v1.0_(ShFr_UI_Mod).exe`.
 3. In **Settings**, install the required drivers:
    - **Wireless Driver (WinUHid)** for Bluetooth emulation.
